@@ -55,7 +55,7 @@ void main() {
       await press(tester, find.text('찾지 못했다고 보내기'));
       await press(tester, find.text('마무리 보기'));
 
-      expect(find.text('기획서 (준비 중)'), findsOneWidget);
+      expect(find.text('기획서 PPT 내려받기'), findsOneWidget);
       expect(find.text('최재성'), findsOneWidget);
       expect(find.text('djaeseong.choi@gmail.com'), findsOneWidget);
       expect(find.textContaining('010-'), findsNothing);

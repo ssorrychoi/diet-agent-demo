@@ -16,8 +16,6 @@ class FinishPanel extends StatelessWidget {
     '찾지 못한 값은 지어내지 않고 모른다고 답합니다.',
   ];
 
-  static const _links = {'기획서': planUrl, '코드': codeUrl};
-
   @override
   Widget build(BuildContext context) {
     final learned = Column(
@@ -34,11 +32,8 @@ class FinishPanel extends StatelessWidget {
       spacing: 8,
       children: [
         const Heading('더 보기', style: AppText.section, level: 2),
-        for (final MapEntry(key: name, value: url) in _links.entries)
-          if (url != null)
-            WebLink(name, url)
-          else
-            Text('$name (준비 중)', style: AppText.body),
+        const WebLink('기획서 PPT 내려받기', planUrl),
+        const WebLink('코드 보기', codeUrl),
         const Heading('만든 사람', style: AppText.section, level: 2),
         const Text(authorName, style: AppText.strong),
         const WebLink(authorEmail, 'mailto:$authorEmail'),

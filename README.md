@@ -33,8 +33,9 @@ flutter build web --release --no-web-resources-cdn --base-href /diet-agent-demo/
 - `lib/meal.dart`: 식단 모델, 열량 계산과 검산 규칙
 - `lib/tutorial_text.dart`: 튜토리얼 단계마다 보이는 설명
 - `lib/intro_view.dart`, `lib/tutorial_view.dart`, `lib/inbox_view.dart`: 시작 화면, 따라 하기, 업무함
-- `lib/config.dart`: 끝 화면의 기획서와 코드 주소(비어 있으면 "준비 중"), 만든 사람의 이름과 연락처
+- `lib/config.dart`: 끝 화면의 기획서와 코드 주소, 만든 사람의 이름과 연락처
 - `lib/widgets/`: 화면 조각
+- `web/diet-agent-plan.pptx`: 끝 화면에서 내려받는 기획서
 
 ## 출처
 
